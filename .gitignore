@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv
+venv/
+ENV/
+.env
+.conda
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Data Files (Recommended to store separately, but ignoring large ones here)
+*.csv
+*.pbix
+*.sql
+*.db
+!Sales_Insights_fullProject.csv # Keep sample if small enough, but it's 15MB. Maybe ignore it?
+# The user might want to keep the sample dataset. I'll ignore general csv and pbix.
+
+# Scratch / Temp
+scratch/
+temp/
+
+# OS
+.DS_Store
+Thumbs.db

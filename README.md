@@ -1,91 +1,107 @@
-# Atliq-Hardware-Sales-Insights-Using-PowerBI-and-SQL
+# 🌌 Universal Data Autopilot
+> **Zero-Configuration, Industrial-Grade Data Intelligence Engine.**
 
-## Problem Statement
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/downloads/)
+[![Plotly](https://img.shields.io/badge/Visuals-Plotly-brightgreen.svg?style=for-the-badge&logo=plotly&logoColor=white)](https://plotly.com/python/)
+[![Architecture](https://img.shields.io/badge/Architecture-Modular-orange.svg?style=for-the-badge)](https://github.com/google-deepmind/antigravity)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
-AtliQ hardware is a company which delivers computer hardware & peripheral Manufacturers to his clients, which has several branches throughout India. The sales director of the company is facing a lot of issues in terms of understanding how the business is performing and what are all the problem company is facing currently as the sales are not as expected and declining gradually. And whenever he calls the regional managers to get the current status of the sales and market, as a human behaviour, these people Humans are not comfortable in consuming numbers from excel files, which is obvious reason for the frustration.Right now, they don't have a good grasp of their sales data, which makes it hard for them to make smart decisions and plan for the future. This lack of insight makes it difficult for AtliQ to spot trends, know what customers want, manage their stock efficiently, and advertise effectively. Because of this, they are missing out on chances to grow and make more money.
+The **Universal Data Autopilot** is a state-of-the-art analytical framework designed to transform raw, messy datasets into executive-level interactive dashboards with **zero manual intervention**. Originally evolved from a specialized Sales Insights tool, it now stands as a brand-agnostic engine capable of mastering any tabular data structure.
 
-To fix this, AtliQ hardware needs a solution that can clearly show their sales patterns. This way, they can use data to make decisions and improve their business. This project aims to help them boost sales, meet their financial goals, and enhance their overall performance.
+---
 
-## Data Discovery
+## ✨ Core Pillars of Intelligence
 
-**Project  Planning using AIMS Grid** -
-It is a project management tool which consists of four components-
+### 🏗️ 1. Autonomous Data Discovery
+The engine automatically scans your environment, detects SQL databases or CSV clusters, and intelligently selects the "Master Analysis" file based on file size and semantic relevance.
 
-- Purpose - (What to do exactly)
-- Stackholder - (Who will be involved)
-- End result - (What do you want to achieve)
-- Success Criteria - (Cost optimization and time save)
+### 🧩 2. Industrial ETL Pipeline
+*   **Semantic Cleaning**: Auto-detects dates, fixes numeric inconsistencies (symbols, commas, currency codes), and handles missing values.
+*   **KPI Targeting**: Uses heuristic scanning to identify revenue, profit, and volume metrics without hard-coded column mapping.
 
-### AIMS Grid
-1. **Purpose** :- To unlock sales insights that are not visible before for the sales them for decision support and automate them to reduced manual time spent in data gathering.
+### 📊 3. Executive Command Center
+High-fidelity, dark-mode interactive visualizations powered by **Plotly**.
+*   **Interactive KPIs**: Real-time revenue and volume indicators.
+*   **Time-Series Intelligence**: Monthly trend analysis with predictive area charting.
+*   **Strategic Maps**: Treemap-based contribution analysis for market/product segmentation.
 
-2. **Stakeholders** :- Sales Director, Marketing Team, Customer Service Team, Data and Analytics Team, IT
+---
 
-3. **End result** :- An automated dashboard providing quick and latest sights in order to support Data driven decision making.
+## 🛠️ System Architecture
 
-4. **Success Criteria** :- Dashboard uncovering sales order insights with latest data available. Sales team able to take better decisions and prove 10% cost saving of total spend. Sales analysis stop data gathering manually in order to save 20% business time and reinvest it value added activity.
+The Autopilot follows a high-efficiency linear pipeline, ensuring data integrity from raw ingestion to final executive insight.
 
+```mermaid
+graph TD
+    A[📂 Raw Data Source] -->|Auto-Discovery| B{🔍 Detection Engine}
+    B -->|CSV/SQL| C[🏗️ ETL Pipeline]
+    C -->|Semantic Cleaning| D[🧼 Processing Layer]
+    D -->|KPI Targeting| E[🎯 Intelligence Hub]
+    E -->|Statistical Audit| F[📊 Presentation Layer]
+    F -->|Plotly| G[🌌 Executive Dashboard]
+    
+    subgraph "The Autopilot Core"
+    B
+    C
+    D
+    E
+    end
+    
+    style G fill:#00FFC6,stroke:#333,stroke-width:2px,color:#000
+    style A fill:#2D7DFF,stroke:#333,stroke-width:2px,color:#fff
+```
 
-## Data Analysis using MySQL
-Completed the Data discovery and then used mySQL for data analysis. SQL database dump is in db_dump.sql file above. Download db_dump.sql file to your local computer.
+---
 
-- Importing Data to MySQL workbench.
-- Analysis of data by looking into different tables and reflecting garbage values.
-- Analysis of different SQL statement on database by executing complex SQL queries.
+## 📂 Project Structure
 
-## Data Cleaning and ETL(Extract, Transform, & Load)
+```text
+.
+├── universal_analyser.ipynb    # Core Autonomous Analytical Engine
+├── Sales_Insights_fullProject.pbix # Legacy BI Dashboard
+├── requirements.txt            # Industrial Stack Dependencies
+├── .gitignore                  # Repository Integrity Rules
+├── README.md                   # Project Command Center
+├── legacy/                     # Archived Development & Source Files
+│   ├── Atliq_Full_Analysis.ipynb
+│   ├── prepare_data.py 
+│   └── Sales_Insights_Using_SQL.sql
+└── readme/                     # Project Assets & Technical Specs
+    ├── dataflow.png            # Visual Process Architecture
+    └── Atliq_Hardware_Legacy.md# Legacy Project Heritage
+```
 
-In the realm of data analysis, the process of data cleaning and ETL (Extract, Transform, Load) plays a crucial role in ensuring that the data we work with is accurate, consistent, and ready for analysis. Below are the detailed steps involved in our data cleaning and ETL process:
+---
 
-**Step 1: Connect to MySQL Database with PowerBI Desktop**- 
-The journey begins by establishing a connection between our MySQL database and PowerBI Desktop. This connection serves as the bridge through which raw data is accessed, setting the stage for comprehensive analysis.
+## 🚀 Getting Started
 
-**Step 2: Load Data into Power BI Desktop**- 
-During this step, all tables created within the database are loaded into Power BI Desktop. This loading process establishes a seamless connection with the SQL database, pulling in all the records and populating the Power BI environment. The integration of data from the source to Power BI is fundamental for subsequent analysis and visualization.
+### Prerequisites
+Ensure you have the industrial stack installed:
+```bash
+pip install -r requirements.txt
+```
 
-**Step 3: Transform Data Using Power Query**- 
-The heart of the data cleaning and ETL process lies in transforming the raw data into a structured and usable format. Power Query comes to our aid, enabling us to cleanse and reshape the dataset. Through various transformations and manipulations, inconsistencies are resolved, missing values are handled, and the data is refined to align with our analytical objectives.
-Once the dataset undergoes this meticulous cleaning and transformation, it emerges prepared for the next stage: data modeling. With a clean and structured dataset in hand, we are equipped to delve into advanced analytics, uncover patterns, and extract meaningful insights that drive informed decision-making.
+### Quick Launch
+1.  **Drop your Data**: Place any CSV or SQL file in the root directory.
+2.  **Ignite the Engine**:
+    ```bash
+    jupyter notebook universal_analyser.ipynb
+    ```
+3.  **Run All Cells**: Watch as the Autopilot discovers, cleans, and visualizes your dataset.
 
-This process ensures that the data we analyze is not just accurate but also optimized for deriving valuable insights, making it an integral part of our data analysis workflow.
+---
 
-## Building Dashboards or Reports
+## 🗺️ Future Roadmap
+- [ ] **LLM Integration**: Natural language querying for custom chart generation.
+- [ ] **Auto-Forecasting**: Integrated ARIMA/Prophet models for time-series prediction.
+- [ ] **Multi-Format Support**: Direct ingestion of Parquet and Excel files.
 
-In this pivotal step, we leverage the power of Power BI Desktop to craft comprehensive dashboards and reports. Utilizing a range of Data Analysis Expressions (DAX) measures, we delve deep into data visualization, transforming raw data into actionable insights. DAX, a powerful formula language, enables us to create calculated columns, tables, and advanced measures, enhancing the granularity of our analysis.
+---
 
-## Insights
+## 🏛️ Legacy Context
+This project was originally built as the **AtliQ Sales Insights** platform (PowerBI + SQL). For documentation related to the original implementation, see:
+*   [Legacy Documentation](readme/Atliq_Hardware_Legacy.md)
 
-- In this dashboard, we can see company has generated total revenue in 4 years ₹ 985M, total profit margin ₹24.7M, Profit margin% 2.5%, Sales Qty ₹2M. in 2020 company has generated 
- total revenue of ₹ 142M by selling a total of 350K and earned a profit of ₹ 2.1M.
-- In 4 years Delhi NCR is our largest market in terms of revenue with ₹ 520M and total contribution of 52.8% with total revenue but if you look at the profit margin Delhi NCR is 
- generating only 2.3% profit margin.
-- If we check the profit margin then here In 2020 Bhubaneshwar comes into the picture which is generating the highest profit margin of 10.48%. Similarly, if we can check the Profit -- 
- Contribution % by Market then here Mumbai is the largest player with 23.89% of total contribution in total profit.
-- In 4 years Bengaluru generating the lowest profit margin of -20.8%.if we can check the Profit Contribution % by Market then here also Bengaluru is the Lower with -0.3% of total 
- contribution in total profit.
-- In our top 5 customers, the Electricalsara Stores is our biggest customer who has generated total ₹ 413 M revenue generated in 4 years.
-- In our top 5 products,the Prod318 is our highest product has generated total ₹ 69M revenue generated in 4 years.
-- In product type Distribution has generated the revenue of ₹494M and ownbrand revenue is ₹494M generated in entire 4 years.
-- Revenue Trend is showing that in June 2020 revenue has been decreased drastically compared to the revenue last year and the profit margin was the least in April 2020.
+---
 
-## Tools, Softwares, and Libraries
-
-- MySQL server and SQL workbench
-- Microsoft Power BI desktop
-- Power Query Editor
-- DAX Language
-
-## References
-
-- https://codebasics.io/panel/webinars/purchases
-- https://www.sqlbi.com/learn/introducing-dax-video-course/0/
-- https://dev.mysql.com/doc/
-
-
-
-
-
-
-
-
-
+Developed with ❤️ by **DIYA PANJWANI**
